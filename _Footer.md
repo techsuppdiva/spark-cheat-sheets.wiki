@@ -1,0 +1,1 @@
+Ask me to speak at your venue, and I'd be happy to share the cheat-sheet for an audience.
